@@ -1,0 +1,10 @@
+Storage:
+  base_path: ./storage
+
+Modules:
+  customized_dict: False
+  enable_debug: False
+
+Backend:
+  port: xxx
+
